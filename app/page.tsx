@@ -858,7 +858,7 @@ const [selectedFormat, setSelectedFormat] = useState("reels");
               <p className="text-sm font-bold text-white uppercase tracking-wider mb-4">Get In Touch</p>
               <div className="space-y-2 text-xs">
                 <p className="text-gray-300 flex items-center gap-2">📞 <span>+91 9354519506</span></p>
-                <p className="text-gray-300 flex items-center gap-2">✉️ <span>pavantimeline@gmail.com</span></p>
+                <p className="text-gray-300 flex items-center gap-2">✉️ <span>nextgenedits075@gmail.com</span></p>
               </div>
               <div className="pt-2">
                 <p className="text-[11px] font-semibold text-gray-400 mb-2">Ready to scale your content?</p>
